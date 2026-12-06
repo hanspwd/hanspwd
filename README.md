@@ -5,7 +5,7 @@
 ### Hi there, I'm Hans <img src="./assets/2.gif" width="28">
 
 **Software Engineer** specializing in Backend Development, now stepping into Cybersecurity.
-Focused on building robust, scalable and secure software — from Concepción, Chile.
+Focused on building robust, scalable and secure software - from Concepción, Chile.
 
 [![GitHub](https://img.shields.io/badge/hanspwd-21262D?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/hanspwd)
 [![sukku.dev](https://img.shields.io/badge/sukku.dev-21262D?style=flat-square&logo=googlechrome&logoColor=FFFFFF)](https://sukku.dev)
@@ -58,14 +58,14 @@ Practicing on **Kali Linux**.
 **Sukku** — a Minecraft identity toolkit.
 
 Look up any player by **username**, browse their complete **name (nick) history**, and
-fetch **skins, capes** and more — all from a single place.
+fetch **skins, capes** and more - all from a single place.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### Sukku Web
-The public web app — look up any player and explore their full identity.
+The public web app - look up any player and explore their full identity.
 
 - Username resolver
 - Nick / name history
